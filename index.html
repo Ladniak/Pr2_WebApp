@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Інженерний калькулятор викидів</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Калькулятор валових викидів твердих частинок</h1>
+
+      <div class="buttons">
+        <button onclick="loadControl()">Контрольний приклад</button>
+        <button onclick="loadVariant()">Мій варіант</button>
+      </div>
+
+      <h2>Вугілля</h2>
+      <input type="number" id="coalMass" placeholder="Маса, т" />
+      <input type="number" id="coalAsh" placeholder="Зольність, %" />
+      <input type="number" id="coalQ" placeholder="Теплота згоряння, МДж/кг" />
+
+      <h2>Мазут</h2>
+      <input type="number" id="mazutMass" placeholder="Маса, т" />
+      <input type="number" id="mazutAsh" placeholder="Зольність, %" />
+      <input type="number" id="mazutQ" placeholder="Теплота згоряння, МДж/кг" />
+
+      <h2>Газ</h2>
+      <input type="number" id="gasVolume" placeholder="Об’єм, тис.м³" />
+
+      <h2>Ефективність золоуловлювання</h2>
+      <input type="number" id="eta" placeholder="η (наприклад 0.985)" />
+
+      <button onclick="calculate()">Розрахувати</button>
+
+      <div class="result" id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
